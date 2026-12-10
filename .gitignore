@@ -1,0 +1,13 @@
+# This repo is PUBLIC and everything in it is served on the website.
+# Internal docs live in the private repo, never here.
+*.md
+*.skill
+*.docx
+*.pdf
+memory/
+.claude/
+
+.DS_Store
+node_modules/
+.env
+.env.*
